@@ -1,0 +1,16 @@
+{
+  "name": "redhealthassignment",
+  "version": "1.0.0",
+  "description": "red Health Assignment ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "jest": "^30.0.5"
+  }
+}

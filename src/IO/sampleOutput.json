@@ -1,0 +1,15 @@
+{
+  "Remaining_Kitty": 2055,
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 4295,
+      "justification": "Allocation based on performance, seniority, targets, and active clients."
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 3650,
+      "justification": "Allocation based on performance, seniority, targets, and active clients."
+    }
+  ]
+}
